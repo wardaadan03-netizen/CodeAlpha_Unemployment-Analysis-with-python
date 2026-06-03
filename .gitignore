@@ -1,0 +1,80 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# VS Code
+
+.vscode/
+
+# PyCharm
+
+.idea/
+
+# Environment Variables
+
+.env
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+# Logs
+
+*.log
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Build Files
+
+build/
+dist/
+*.egg-info/
+
+# Testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model Files (optional)
+
+models/
+*.pkl
+*.joblib
+
+# Generated Outputs
+
+outputs/
+reports/
+figures/
+
+# Temporary Files
+
+temp/
+tmp/
+
+# CSV Files (Optional)
+
+# Uncomment if datasets are large
+
+# data/*.csv
+
+# Keep dataset folder but ignore large datasets
+
+# !data/.gitkeep
